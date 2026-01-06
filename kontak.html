@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kontak | Vincent van Gogh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- BANNER -->
+    <div class="banner">
+      <img src="banner.jpeg" alt="Banner Vincent van Gogh">
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biografi.html">Biography</a></li>
+        <li><a href="galeri.html">Gallery</a></li>
+        <li><a class="active" href="kontak.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+      <div class="page-head">
+        <span class="pill">✉️ Contact</span>
+        <h1>Hubungi Saya</h1>
+        <p>
+          Punya saran, pertanyaan, atau kritik tentang website ini? Kirim pesan lewat form di bawah ini.
+        </p>
+      </div>
+
+      <div class="contact2-grid">
+
+        <!-- KIRI: INFO -->
+        <div class="contact-card">
+          <h3>Informasi Kontak</h3>
+          <p class="muted">
+            Website ini dibuat untuk tugas UAS Pemrograman Web. Kamu bisa menghubungi saya melalui informasi berikut.
+          </p>
+
+          <div class="contact-list">
+            <div class="citem">
+              <div class="cicon">📧</div>
+              <div>
+                <b>Email</b>
+                <div class="muted">nadianisasyakirah30@gmail.com</div>
+              </div>
+            </div>
+
+            <div class="citem">
+              <div class="cicon">📱</div>
+              <div>
+                <b>WhatsApp</b>
+                <div class="muted">0895-3580-26051</div>
+              </div>
+            </div>
+
+            <div class="citem">
+              <div class="cicon">📍</div>
+              <div>
+                <b>Alamat</b>
+                <div class="muted">Jakarta Barat, Indonesia</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote">
+            <p>“Terima kasih sudah melihat website saya. Kritik &amp; saran sangat membantu.”</p>
+            <small>— Pemilik Website</small>
+          </div>
+        </div>
+
+        <!-- KANAN: FORM -->
+        <div class="contact-card">
+          <h3>Kirim Pesan</h3>
+          <p class="muted">Silakan isi data di bawah ini.</p>
+
+          <form class="form" id="contactForm">
+            <label>Nama</label>
+            <input type="text" name="nama" placeholder="Masukkan nama" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Masukkan email" required>
+
+            <label>Subjek</label>
+            <input type="text" name="subjek" placeholder="Contoh: Saran tampilan galeri" required>
+
+            <label>Kategori</label>
+            <select name="kategori" required>
+              <option value="">Pilih kategori</option>
+              <option value="Saran">Saran</option>
+              <option value="Pertanyaan">Pertanyaan</option>
+              <option value="Kritik">Kritik</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+
+            <label>Pesan</label>
+            <textarea name="pesan" rows="5" placeholder="Tulis pesan..." required></textarea>
+
+            <button type="submit">Kirim</button>
+          </form>
+
+          <div class="mini-alert" id="miniAlert" style="display:none;">
+            ✅ Pesan kamu berhasil dikirim. Terima kasih!
+          </div>
+        </div>
+
+      </div><!-- /contact2-grid -->
+
+    </main><!-- /content -->
+
+    <!-- FOOTER + JAM -->
+    <footer class="footer">
+      <p>© 2026 Nadia Nisa Syakirah | NIM: 251011701237 | Kelas: 01SIFP001</p>
+
+      <div class="clock-box">
+        <div class="clock-left">
+          <div class="clock-day" id="clock-day">Hari</div>
+          <div class="clock-date" id="clock-date">Tanggal</div>
+        </div>
+        <div class="clock-time" id="clock-time">00:00:00</div>
+      </div>
+    </footer>
+
+  </div><!-- /container -->
+
+  <!-- JS (taruh DI BAWAH biar pasti jalan) -->
+  <script src="waktu.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Jam
+      if (typeof waktu === "function") waktu();
+
+      // Feedback form
+      const form = document.getElementById("contactForm");
+      const alertBox = document.getElementById("miniAlert");
+
+      if (!form) console.log("Form #contactForm tidak ketemu");
+      if (!alertBox) console.log("Alert #miniAlert tidak ketemu");
+
+      if (form && alertBox) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          alertBox.style.display = "block";
+          form.reset();
+
+          setTimeout(function () {
+            alertBox.style.display = "none";
+          }, 3000);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

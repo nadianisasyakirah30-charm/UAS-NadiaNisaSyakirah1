@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galeri | Vincent van Gogh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="banner">
+      <img src="banner.jpeg" alt="Banner Vincent van Gogh">
+    </div>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biografi.html">Biography</a></li>
+        <li><a class="active" href="galeri.html">Gallery</a></li>
+        <li><a href="kontak.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+      <div class="section-title">
+        <h2>Galeri Karya</h2>
+        <span>Klik gambar untuk preview</span>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="g-item"
+          onclick="openModal('The Starry Night.jpg','The Starry Night','Lukisan tahun 1889 yang menampilkan langit malam berputar dengan nuansa biru kuat.')">
+          <img src="The Starry Night.jpg" alt="Starry Night">
+          <div class="cap">
+            <b>The Starry Night</b>
+            <small>1889 • langit malam ekspresif</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Sunflower.jpg','Sunflowers','Seri bunga matahari dengan warna kuning cerah, salah satu karya paling ikonik Van Gogh.')">
+          <img src="Sunflower.jpg" alt="Sunflowers">
+          <div class="cap">
+            <b>Sunflowers</b>
+            <small>Seri ikonik • kuning dominan</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Badroom in Arles.jpg','Bedroom in Arles','Suasana kamar sederhana dengan warna-warna kontras yang khas.')">
+          <img src="Badroom in Arles.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>Bedroom in Arles</b>
+            <small>Interior • warna kontras</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Cafe Terrace at Night.jpg','Cafe Terrace at Night','Kafe malam dengan cahaya kuning hangat yang kontras dengan langit gelap.')">
+          <img src="Cafe Terrace at Night.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>Cafe Terrace at Night</b>
+            <small>Kota malam • cahaya hangat</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Irises.jpg','Irises','Bunga iris dengan warna biru dan ungu yang hidup dan seimbang.')">
+          <img src="Irises.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>Irises</b>
+            <small>Bunga • biru dan ungu</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Wheatfield with Cypresses.jpg','Wheatfield with Cypresses','Ladang gandum kuning dengan pohon cemara dan langit yang bergerak dinamis.')">
+          <img src="Wheatfield with Cypresses.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>Wheatfield with Cypresses</b>
+            <small>Lanskap • gerak dinamis</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('The Yellow House.jpg','The Yellow House','Bangunan kuning cerah yang melambangkan kehangatan dan harapan.')">
+          <img src="The Yellow House.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>The Yellow House</b>
+            <small>Arsitektur • kuning dominan</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('The Potato Eaters.jpg','The Potato Eaters','Adegan makan sederhana dengan suasana suram dan realistis.')">
+          <img src="The Potato Eaters.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>The Potato Eaters</b>
+            <small>Kehidupan sehari-hari • warna gelap</small>
+          </div>
+        </div>
+
+        <div class="g-item"
+          onclick="openModal('Olive Trees.jpg','Olive Trees','Pohon zaitun dengan sapuan kuas berputar yang penuh energi.')">
+          <img src="Olive Trees.jpg" alt="Bedroom in Arles">
+          <div class="cap">
+            <b>Olive Trees</b>
+            <small>Lanskap • sapuan kuas kuat</small>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Nadia Nisa Syakirah | NIM: 251011701237 | Kelas: 01SIFP001</p>
+
+      <div class="clock-box">
+        <div class="clock-left">
+          <div class="clock-day" id="clock-day">Hari</div>
+          <div class="clock-date" id="clock-date">Tanggal</div>
+        </div>
+        <div class="clock-time" id="clock-time">00:00:00</div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <img class="modal-img" id="modalImg" alt="Preview">
+      <div class="modal-meta">
+        <div>
+          <h4 id="modalTitle">Judul</h4>
+          <p id="modalDesc">Deskripsi</p>
+        </div>
+        <button class="close-btn" type="button" onclick="closeModal()">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS (DI BAWAH BIAR PASTI JALAN) -->
+  <script src="gallery.js"></script>
+  <script src="waktu.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof waktu === "function") waktu();
+    });
+  </script>
+
+</body>
+</html>

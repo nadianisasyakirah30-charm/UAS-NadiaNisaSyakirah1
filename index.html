@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Vincent van Gogh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    
+    <!-- BANNER -->
+    <div class="banner">
+      <img src="banner.jpeg" alt="Banner Vincent van Gogh">
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="biografi.html">Biography</a></li>
+        <li><a href="galeri.html">Gallery</a></li>
+        <li><a href="kontak.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+      <!-- HERO -->
+      <section class="hero-section">
+        <span class="tag">🏠 Home</span>
+        <h1>Vincent van Gogh</h1>
+        <p>
+          Pelukis post-impresionis dengan ciri khas warna kuning dan biru, mengekspresikan cahaya, harapan, dan gejolak batin melalui sapuan kuas yang kuat.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="galeri.html">Lihat Gallery</a>
+          <a class="btn btn-outline" href="biografi.html">Baca Biography</a>
+        </div>
+      </section>
+
+      <!-- RINGKASAN -->
+      <section>
+        <div class="section-title">
+          <h2>Ringkasan Singkat</h2>
+          <span>Kenapa Van Gogh terkenal?</span>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <img src="The Starry Night.jpg" alt="Sapuan kuas">
+            <div class="pad">
+              <h4>Sapuan Kuas Ekspresif</h4>
+              <p>
+                Van Gogh dikenal dengan sapuan kuas tebal dan penuh energi, menciptakan lukisan dengan gerakan dinamis dan emosional.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="kombinasi.jpeg" alt="Warna">
+            <div class="pad">
+              <h4>Warna Biru-Kuning</h4>
+              <p>
+                Van Gogh dikenal dengan kontras warna biru dan kuning yang mencolok, melambangkan cahaya, keindahan, dan kegelisahan.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="vincent van gogh.jpg" alt="Kisah">
+            <div class="pad">
+              <h4>Kisah Hidup yang Kuat</h4>
+              <p>
+                Perjalanan hidupnya membuat karya-karyanya terasa jujur, penuh perjuangan, dan harapan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight">
+          <b>4 Fakta Singkat</b>
+          <ul>
+            <li>Nama lengkap: Vincent Willem van Gogh</li>
+            <li>Lahir: 30 Maret 1853 Zundert, Belanda</li>
+            <li>Wafat: 29 Juli 1890 Auvers-sur-Oise, Prancis</li>
+            <li>Karya terkenal: The Starry Night dan Sunflowers</li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+    <!-- /content -->
+
+    <!-- FOOTER + JAM -->
+    <footer class="footer">
+      <p>© 2026 Nadia Nisa Syakirah | NIM: 251011701237 | Kelas: 01SIFP001</p>
+
+      <div class="clock-box">
+        <div class="clock-left">
+          <div class="clock-day" id="clock-day">Hari</div>
+          <div class="clock-date" id="clock-date">Tanggal</div>
+        </div>
+        <div class="clock-time" id="clock-time">00:00:00</div>
+      </div>
+    </footer>
+
+  </div>
+  <!-- /container -->
+
+  <!-- JS -->
+  <script src="waktu.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof waktu === "function") waktu();
+    });
+  </script>
+</body>
+</html>

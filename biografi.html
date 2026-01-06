@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biograpi | Vincent van Gogh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- BANNER (GAMBAR SAJA, NO TEXT OVERLAY) -->
+    <div class="banner">
+      <img src="banner.jpeg" alt="Banner Vincent van Gogh">
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="biografi.html">Biography</a></li>
+        <li><a href="galeri.html">Gallery</a></li>
+        <li><a href="kontak.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+      <!-- PAGE HEADER (pengganti teks yang tadinya nutup banner) -->
+      <section class="page-head">
+        <span class="pill">📚 Biography</span>
+        <h1>Vincent van Gogh</h1>
+        <p>
+          Pelukis pascaimpresionis Belanda yang menjadi salah satu tokoh paling terkenal dan berpengaruh dalam sejarah seni di Barat. Dalam waktu lebih dari satudasawarsa, ia menciptakan kurang lebih 2.100 karya seni. Karya-karya tersebut meliputi lukisan banteng alam, alam benda, potret, dan potret diri.
+        </p>
+      </section>
+
+      <!-- BIO LAYOUT -->
+      <section class="bio-grid">
+
+        <!-- KIRI: CARD PROFIL -->
+        <div class="bio-card">
+          <div class="bio-card-top">
+            <img class="bio-photo" src="vincent van gogh.jpg" alt="Vincent van Gogh">
+            <div>
+              <h3>Profil Singkat</h3>
+              <p class="muted">
+                Vincent Willem van Gogh (1853–1890) adalah pelukis Belanda yang terkenal karena ekspresi emosi lewat warna dan tekstur cat.
+              </p>
+            </div>
+          </div>
+
+          <div class="bio-facts">
+            <div class="fact">
+              <small>Lahir</small>
+              <b>30 Maret 1853</b>
+            </div>
+            <div class="fact">
+              <small>Asal</small>
+              <b>Zundert, Belanda</b>
+            </div>
+            <div class="fact">
+              <small>Aliran</small>
+              <b>Post-Impresionisme</b>
+            </div>
+            <div class="fact">
+              <small>Gaya</small>
+              <b>Warna kuat &amp; impasto</b>
+            </div>
+          </div>
+
+          <div class="quote">
+            <p>
+              “Melalui warna, Van Gogh berusaha menyampaikan perasaan—bukan sekadar bentuk.”
+            </p>
+            <small>— Ringkasan interpretasi gaya Van Gogh</small>
+          </div>
+        </div>
+
+        <!-- KANAN: TIMELINE -->
+        <div class="bio-card">
+          <h3>Timeline Perjalanan</h3>
+          <p class="muted">Ringkasan fase penting hidup dan berkarya.</p>
+
+          <div class="timeline2">
+            <div class="t2">
+              <div class="dot"></div>
+              <div class="t2-body">
+                <b>1853 - Masa awal</b>
+                <p>Lahir di Zundert, Belanda. Tumbuh dalam keluarga sederhana.</p>
+              </div>
+            </div>
+
+            <div class="t2">
+              <div class="dot"></div>
+              <div class="t2-body">
+                <b>1880 - Mulai serius melukis</b>
+                <p>Mulai fokus ke seni, belajar menggambar dan melukis secara intens.</p>
+              </div>
+            </div>
+
+            <div class="t2">
+              <div class="dot"></div>
+              <div class="t2-body">
+                <b>1886-1888 - Paris</b>
+                <p>Palet warna lebih cerah, terpengaruh seniman lain dan gaya modern.</p>
+              </div>
+            </div>
+
+            <div class="t2">
+              <div class="dot"></div>
+              <div class="t2-body">
+                <b>1888-1889 - Arles</b>
+                <p>Melukis pemandangan, kamar, dan seri bunga; warna kuning makin dominan.</p>
+              </div>
+            </div>
+
+            <div class="t2">
+              <div class="dot"></div>
+              <div class="t2-body">
+                <b>1889 - Karya-karya ikonik</b>
+                <p>Muncul karya terkenal seperti lukisan langit malam dengan sapuan dinamis.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bio-actions">
+            <a class="btn btn-primary" href="galeri.html">Lihat Karya di Gallery</a>
+            <a class="btn btn-outline" href="kontak.html">Contact</a>
+          </div>
+        </div>
+
+      </section>
+      <!-- /bio-grid -->
+
+    </main>
+    <!-- /content -->
+
+    <!-- FOOTER + JAM -->
+    <footer class="footer">
+      <p>© 2026 Nadia Nisa Syakirah | NIM: 251011701237 | Kelas: 01SIFP001</p>
+
+      <div class="clock-box">
+        <div class="clock-left">
+          <div class="clock-day" id="clock-day">Hari</div>
+          <div class="clock-date" id="clock-date">Tanggal</div>
+        </div>
+        <div class="clock-time" id="clock-time">00:00:00</div>
+      </div>
+    </footer>
+
+  </div>
+  <!-- /container -->
+
+  <!-- JS (taruh DI BAWAH biar pasti jalan) -->
+  <script src="waktu.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof waktu === "function") waktu();
+    });
+  </script>
+</body>
+</html>
